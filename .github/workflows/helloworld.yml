@@ -1,4 +1,5 @@
 name: "Hello world workflows"
+
 on:
   push:
     branches:
@@ -7,9 +8,11 @@ on:
 
 jobs:
   hello_world:
-    runs_on: ubuntu_latest
+    runs-on: ubuntu-latest
+
     steps:
       - name: "print hello world"
         run: echo "Hello world"
+
       - name: "print current date"
         run: date
