@@ -1,7 +1,7 @@
 name: "Hello world workflows"
 on:
   push:
-    branchs:
+    branches:
       - master
       - prod
 
